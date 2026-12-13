@@ -32,3 +32,7 @@ Raspberry Pi and Linux are initial targets. Firmware compatibility, installation
 Share firmware versions, CAT protocol findings, feature requests and reproducible issues through GitHub Issues. Do not post credentials, private logs or precise home locations.
 
 RadioIQ is independent of the receiver manufacturer.
+
+## DX Sensitive waterfall analysis
+
+Experimental detector and shared browser widget are now available in [dx/](dx/README.md). Features include adaptive intensity thresholds, rolling 60-second spectrum history, 4096-bin raw waterfall data and AI-readable RF candidates. Tested on the personal prototype; this is not yet a complete portable RadioIQ release.
