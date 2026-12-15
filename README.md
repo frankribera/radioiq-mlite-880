@@ -2,7 +2,9 @@
 
 **Your radio. Your AI. Connected.**
 
-An independent community project by Frank Ribera for the MLite-880 SDR receiver on Raspberry Pi and Linux.
+An independent, Linux-based software platform by Frank Ribera that transforms the MLite-880 into a remotely accessible, AI-connected software-defined radio.
+
+Designed for Raspberry Pi, Linux desktops, mini PCs and other compatible Linux systems, RadioIQ combines advanced spectrum analysis, live audio streaming, automatic speech transcription, intelligent reception logging and AI integration. Linux is the primary target platform; Raspberry Pi 5 is the tested reference hardware.
 
 ## Development status
 
@@ -25,7 +27,34 @@ Public distribution will use configurable device paths and local storage. Never 
 
 ## Compatibility
 
-Raspberry Pi and Linux are initial targets. Firmware compatibility, installation instructions and AI client support will be documented after testing. Mobile ChatGPT compatibility is not yet validated for public distribution.
+Linux is the primary platform, rather than a requirement to own a Raspberry Pi.
+
+| Hardware | Compatibility status |
+| --- | --- |
+| Raspberry Pi 5 | Tested personal prototype |
+| Raspberry Pi 4 | Candidate; not tested |
+| Intel NUC / Intel or AMD mini PC | Candidate; not tested |
+| Linux desktop or laptop | Candidate; not tested |
+| Orange Pi / NVIDIA Jetson | Potential target; not tested |
+| Linux virtual machine | Potential target; requires USB passthrough |
+
+### Target Linux environments
+
+- Ubuntu 24.04 LTS
+- Debian 12 and 13
+- Raspberry Pi OS 64-bit
+- ARM64 and x86-64 architectures
+
+These are proposed distribution targets, not a certified compatibility list. Core dependencies include Python, Whisper.cpp, Icecast, Apache, PHP, systemd and GitHub CLI. Faster x86-64 hardware may improve speech inference performance, depending on configuration.
+
+### Portability roadmap
+
+- Replace host-specific paths with configurable installation and storage paths.
+- Implement automatic USB device detection and document receiver permissions.
+- Package dependencies and provide a guided installer.
+- Validate x86-64 and additional ARM64 systems, firmware compatibility and end-to-end AI integration.
+
+ChatGPT on iOS has been verified with the personal prototype's private relay; public installation and onboarding remain unvalidated.
 
 ## Contributing
 
